@@ -61,7 +61,7 @@
       const cat = currentLang==='sq' ? p.category : p.category_en;
       const desc = currentLang==='sq' ? p.description : p.description_en;
       return `<article class="project-card" data-project="${p.id}">
-        <div class="project-cover"><img src="${esc(p.images[0])}" alt="${esc(title)}" loading="lazy"></div>
+        <div class="project-cover"><img src="${esc(p.cover || p.images[0])}" alt="${esc(title)}" loading="lazy"></div>
         <div class="project-body">
           <div class="tag">${esc(cat)}</div>
           <h3>${esc(title)}</h3>

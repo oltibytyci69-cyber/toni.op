@@ -272,6 +272,7 @@ window.TONI_CONTENT = {
     {
       "id": 11,
       "title": "Shtëpia e Qehajve në Pejë",
+      "cover": "assets/images/project-11/02.webp",
       "title_en": "Qehaj family house in Peja",
       "location": "Pejë, Kosovë",
       "location_en": "Peja, Kosovo",
@@ -328,6 +329,7 @@ window.TONI_CONTENT = {
     {
       "id": 4,
       "title": "Kulla e Ymer Pogës",
+      "cover": "assets/images/project-4/IMG_1075.jpg",
       "title_en": "Ymer Poga Tower",
       "location": "Rogovë e Hasit, Gjakovë",
       "location_en": "Rogovë e Hasit, Gjakova",
