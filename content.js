@@ -295,6 +295,7 @@ window.TONI_CONTENT = {
     {
       "id": 2,
       "title": "Shtëpia Muze e Ymer Elshanit",
+      "cover": "assets/images/project-4/IMG_1075.jpg",
       "title_en": "Ymer Elshani Museum House",
       "location": "Korroticë e Ulët, Drenas",
       "location_en": "Korroticë e Ulët, Drenas",
@@ -329,7 +330,6 @@ window.TONI_CONTENT = {
     {
       "id": 4,
       "title": "Kulla e Ymer Pogës",
-      "cover": "assets/images/project-4/IMG_1075.jpg",
       "title_en": "Ymer Poga Tower",
       "location": "Rogovë e Hasit, Gjakovë",
       "location_en": "Rogovë e Hasit, Gjakova",
