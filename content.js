@@ -407,6 +407,28 @@ window.TONI_CONTENT = {
         "assets/images/project-10/09.jpeg",
         "assets/images/project-10/10.jpeg"
       ]
+    },
+    {
+      "id": 11,
+      "title": "Shtëpia e Qehajve në Pejë",
+      "title_en": "Qehaj Family House in Peja",
+      "location": "Pejë, Kosovë",
+      "location_en": "Peja, Kosovo",
+      "category": "Restaurim & konservim",
+      "category_en": "Restoration & conservation",
+      "description": "TONI O.P. ka përfunduar punimet restauruese dhe konservuese në Shtëpinë e Qehajve në Pejë, një objekt me vlera të rëndësishme historike dhe arkitekturore, i dalluar për elementet karakteristike të arkitekturës tradicionale, veçanërisht për erkerin tradicional – një element arkitektonik i dalë nga plani i fasadës, i cili krijon zgjerim të hapësirës së brendshme dhe thekson kompozicionin vertikal të fasadës, duke i dhënë objektit identitetin e tij të veçantë arkitekturor. Ndërhyrjet u realizuan me synim ruajtjen e autenticitetit, veçorive arkitekturore dhe materialeve tradicionale të objektit, duke kontribuar në mbrojtjen dhe përcjelljen e kësaj vlere të trashëgimisë kulturore te brezat e ardhshëm.",
+      "description_en": "TONI O.P. has completed restoration and conservation works on the Qehaj Family House in Peja, a building of significant historical and architectural value. It is distinguished by characteristic elements of traditional architecture, particularly its traditional oriel – a feature projecting beyond the plane of the façade, expanding the interior space and emphasizing the vertical composition of the façade, giving the building its distinctive architectural identity. The interventions aimed to preserve the authenticity, architectural features and traditional materials of the building, contributing to the protection and transmission of this cultural heritage asset to future generations.",
+      "images": [
+        "assets/images/project-11/cover.webp",
+        "assets/images/project-11/02.webp",
+        "assets/images/project-11/03.webp",
+        "assets/images/project-11/04.webp",
+        "assets/images/project-11/05.jpg",
+        "assets/images/project-11/06.webp",
+        "assets/images/project-11/07.webp",
+        "assets/images/project-11/08.webp",
+        "assets/images/project-11/09.webp"
+      ]
     }
   ]
 };
